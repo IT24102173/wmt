@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "framer-motion": "^12.34.0",
+    "tesseract.js": "^7.0.0"
+  }
+}
